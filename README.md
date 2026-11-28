@@ -7,6 +7,20 @@ Paytm VoiceOS is a dual-sided voice application linking customer grocery plannin
 1. **Customer Interface (`/customer`)**: An interactive voice assistant (Aanya) helping users plan recipes, balance budgets, deduct kitchen pantry items, and auto-save spare change with Paytm Voice Gullak.
 2. **Merchant Terminal (`/merchant`)**: A simulated Paytm Soundbox 3.0 terminal featuring dynamic LED ring animations, instant payment alerts, hands-free billing, and a spoken ledger (AwazKhata) with WhatsApp reminder links.
 
+## Dual-User Role Links & Access
+
+Paytm VoiceOS features dedicated URLs tailored for each user role:
+
+| Role | Target Device | Direct Link | Experience Highlights |
+| :--- | :--- | :--- | :--- |
+| **Customer (Shopper)** | Mobile Phone | `/customer` (or `?role=customer`) | **Aanya Voice Companion**, Dynamic Recipe & Budget Scaling, Pantry Memory, Chalkboard OCR, **Paytm Voice Gullak** spare change vault, and UPI QR Checkout. |
+| **Merchant (Dukandar)** | Laptop / Desktop | `/merchant` (or `?role=merchant`) | **Paytm Soundbox 3.0** with glowing circular LED ring, hands-free voice billing, acoustic noise rejection, and **AwazKhata** ledger with WhatsApp voice reminders. |
+
+> **Smart Auto-Detection**: If a user opens the root URL (`/`), the app automatically detects the device type:
+> - **Mobile screen (< 768px)** automatically loads the **Customer App**.
+> - **Desktop / Laptop screen** automatically loads the **Merchant Soundbox Terminal**.
+> - A toggle pill on the merchant screen also allows instant switching between views during evaluation.
+
 ## Key Features
 - **Aanya Voice Assistant**: Real-time conversational voice synthesis and speech recognition.
 - **Dynamic Recipe & Budget Planner**: Custom meal scaling (e.g. Biryani or Paneer for any group size and budget).
